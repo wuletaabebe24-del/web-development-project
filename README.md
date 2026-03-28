@@ -50,5 +50,5 @@ Before you begin, ensure you have installed:
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/yourusername/lichgogo-elearning.git
+git clone https://github.com/wuletaabebe24-del/lichgogo-elearning.git
 cd lichgogo-elearning
